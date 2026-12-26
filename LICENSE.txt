@@ -1,0 +1,19 @@
+ASTRAGLASS — FREEWARE LICENCE NOTICE
+Copyright © 2026 Skullsplitter. All rights reserved in Skullsplitter's original proprietary contributions.
+
+1. Free use
+You may download, install and run an official copy of AstraGlass without charge for personal, non-commercial Star Citizen gameplay, and make copies for your own installation and backup.
+
+2. Distribution and branding
+Except as permitted by applicable law or an applicable third-party licence, no permission is granted to sell, republish, redistribute or distribute modified versions of Skullsplitter's proprietary application components or to use the AstraGlass or Skullsplitter branding to imply endorsement. Please direct users to the official releases rather than rehosting the application. Other permissions require prior written consent from Skullsplitter.
+
+3. Third-party rights
+This notice applies only to original contributions owned by Skullsplitter. It does not claim ownership of or sublicense Star Citizen materials, third-party libraries, fonts, datasets, or other third-party content. Those components remain governed by their respective terms, including the Star Citizen Developer Terms and Licence. Nothing in this notice restricts rights granted by those terms, mandatory statutory rights, or rights required by the hosting platform's terms. See LICENSE-StarCitizen-Developer-Terms.txt, NOTICE.txt, LICENSES-third-party.txt and font-licences/.
+
+4. No affiliation
+AstraGlass is an independent fan project and is not affiliated with, endorsed by or supported by Cloud Imperium Games or Roberts Space Industries.
+
+5. Warranty
+AstraGlass is provided as available, without an additional contractual warranty to the extent permitted by applicable law. This notice does not exclude or limit any liability, guarantee or consumer right that cannot lawfully be excluded or limited.
+
+Official distribution: https://github.com/Skullsplitter-Dev/AstraGlass-Releases/releases
