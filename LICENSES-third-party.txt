@@ -112,3 +112,12 @@ https://github.com/Azharran/sc-unpacked-data, with places it lacks from
 https://github.com/voidput/sc-gamedata-dumps, https://uexcorp.space and
 https://starmap.space.
 Star Citizen place names belong to Cloud Imperium Games.
+
+----------------------------------------------------------------------
+
+Navigation map data (nav-map-data.js)
+Positions of stars, planets, moons and places are Star Citizen game data,
+(c) Cloud Imperium Games, as published by the community projects
+sc-unpacked-data (Azharran) and, for some record names, sc-gamedata-dumps
+(voidput). The extent of the Aaron Halo comes from a community survey
+published at cstone.space.
