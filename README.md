@@ -7,7 +7,7 @@
 
 AstraGlass turns a second touchscreen on your Windows PC into a ship and character panel for Star Citizen. It reads the game's own telemetry, shows what matters for what you are doing, and sends the actions you touch back to the game. It does not inject keys, run macros or modify the game.
 
-Version 1.1 · Developed by **Skullsplitter** · Free for non-commercial Star Citizen gameplay. An unofficial fan project, not affiliated with or endorsed by Cloud Imperium Games or Roberts Space Industries.
+Version 1.1.1 · Developed by **Skullsplitter** · Free for non-commercial Star Citizen gameplay. An unofficial fan project, not affiliated with or endorsed by Cloud Imperium Games or Roberts Space Industries.
 
 ## Download
 
@@ -85,9 +85,9 @@ A flight in a Drake Corsair, in eight steps: sitting down, take-off, quantum jum
 
 ## The moving ship
 
-The hologram follows your flying. There is usually nothing to set up: AstraGlass reads which axis you have bound to what from your game profile.
+The hologram follows your flying. There is usually nothing to set up: AstraGlass reads which axis you have bound to what from your game profile, and takes anything the profile leaves out from the layout you exported last.
 
-To set it up by hand instead, open **More › Settings › Display**, tap **Set up** beside **Flight controls** and move each axis when asked: pitch, roll, yaw, strafe right and strafe up. Do it while landed or powered down, as the game gets your stick too. **Reset** returns to the game's bindings.
+To set it up by hand instead, open **More › Settings › Display**, tap **Set up** beside **Flight controls** and move each axis when asked: pitch, roll, yaw, and strafe right, up and forward. Do it while landed or powered down, as the game gets your stick too. **Reset** returns to the game's bindings.
 
 You need to set it up by hand if a turn is missing: bindings you never changed in the game are not in your profile, and neither two identical controllers nor the rotation and slider axes can be told apart reliably.
 
@@ -112,7 +112,7 @@ On **Ops › Mining › Rock calculator**, pick your mining head and enter the m
 
 ## Install
 
-1. Download `AstraGlass-1.1-win-x64.zip` from the official [Releases page](https://github.com/Skullsplitter-Dev/AstraGlass-Releases/releases/latest).
+1. Download `AstraGlass-1.1.1-win-x64.zip` from the official [Releases page](https://github.com/Skullsplitter-Dev/AstraGlass-Releases/releases/latest).
 2. Extract the entire archive into a new folder.
 3. Open `AstraGlass.exe`. No separate .NET SDK or runtime installation is needed; Microsoft Edge WebView2 Runtime must be installed.
 
@@ -150,7 +150,7 @@ Turn on **Settings › Devices and recording › Allow tablets and phones**, res
 
 - The panel shows only what the game publishes, and the game decides which actions are available. An accepted command does not prove that the action happened; some door locks may not change.
 - Heading is shown only near a surface or in atmosphere. The game does not publish pitch or roll, so the hologram's tilt comes from your controls, or from turns and climbs.
-- Space dust takes forward speed from the game, so flying backwards looks like flying forwards. Strafes show what you push on your stick.
+- The game sends speed without a direction. Space dust flows backwards when you fly backwards on a controller AstraGlass reads; with mouse and keyboard it always flows forwards. Strafes show what you push on your stick.
 - The map shows your last known location, not your exact position.
 - Estimates, the rock calculator, landing thresholds and the High G level are first guesses.
 - Gear, helmet and out-of-air features read an undocumented log format, so a game patch can break them.
