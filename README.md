@@ -7,13 +7,21 @@
 
 AstraGlass turns a second touchscreen on your Windows PC into a ship and character panel for Star Citizen. It reads the game's own telemetry, shows what matters for what you are doing, and sends the actions you touch back to the game. It does not inject keys, run macros or modify the game.
 
-Version 1.1.1 · Developed by **Skullsplitter** · Free for non-commercial Star Citizen gameplay. An unofficial fan project, not affiliated with or endorsed by Cloud Imperium Games or Roberts Space Industries.
+Version 1.3.1 · Developed by **Skullsplitter** · Free for non-commercial Star Citizen gameplay. An unofficial fan project, not affiliated with or endorsed by Cloud Imperium Games or Roberts Space Industries.
 
 ## Download
 
 **[Download AstraGlass for Windows 64-bit](https://github.com/Skullsplitter-Dev/AstraGlass-Releases/releases/latest)** · [User Guide (PDF)](AstraGlass-User-Guide.pdf)
 
 Free to use. No account or payment required to download from the public release page. This is the official distribution and support repository; the application source is private. Choose the Windows ZIP under **Assets**, not the automatically generated repository source archives, which contain documentation and notices only.
+
+## New since 1.1
+
+- **Routes straight from the star map.** Set a route and it shows on the Nav map, without having flown there first. AstraGlass reads a picture of the game window for this. It is on from the start, and you can switch it off.
+- **Every jump shows its progress,** including jumps you aim without the star map, which are named when AstraGlass can work out where they lead.
+- **Routes flown in several jumps** show the one you are on, with your final destination beside it.
+- **Break a jump off** and the map marks an estimated position, where the next one starts.
+- **Every screen shows the same trip,** and a jump is taken up again after you reload a page or reopen AstraGlass.
 
 ## New in 1.1
 
@@ -97,7 +105,28 @@ You need to set it up by hand if a turn is missing: bindings you never changed i
 
 ## Navigation map
 
-**System** shows the whole star system; the second button shows the planet you are at. The game does not send your exact position, so the map marks your last known location, and the route and progress during a quantum jump are an illustration.
+**System** shows the whole star system; the second button shows the planet you are at. The map stays on System until you tap that button. The game's telemetry does not send your position, so the map marks your last known location, or your position as the star map showed it when you set a route. The route and progress during a quantum jump are an illustration: the line fills as the game's estimated time for the jump runs out. Every jump shows its progress. The line is cyan where AstraGlass can confirm it and yellow where it is approximate: a leg on the way (filled only as far as its length reaches), or a jump first seen part of the way through. When a jump's start or destination is not on the map or was not detected, a bar under the map shows the progress instead. AstraGlass itself follows the trip, so every screen shows the same, and a jump is taken up again after a page is reloaded, the connection drops or AstraGlass is reopened, as long as the drive's arrival time shows that it is the same jump. After a jump you break off, the map marks an **Estimated position**, worked out from the distance that was left, and the next jump starts from it in yellow. This needs both ends of the broken-off jump to be known. On a route flown in legs, the map shows the leg you are flying and names the place you set as **Route set**. When the two ends of a route are close together, the map zooms in so you can see it.
+
+A jump you aim without the star map has no destination from the game. AstraGlass names it when it can: from the place number the game writes in `Game.log` as you arrive, and before that from the jump's length, when only one place (or one planet) is that far from where you started. A name worked out from the length is marked **Likely** and drawn in yellow. When neither tells, the bar under the map reads **Destination not detected**. The game gives places only as numbers: AstraGlass knows a few, learns others as you visit them, and keeps them in `%APPDATA%\AstraGlass`. A game update can change them, so each counts only for the version of the game it was seen in.
+
+A route stays until you arrive, cancel it or change server; one the game says nothing more about is dropped after an hour. It appears:
+
+- while the drive aligns and during the jump;
+- when you set a route in the star map, if **Read routes from the star map** is on (see below);
+- otherwise, once AstraGlass has seen a route to that destination flown to the end on the same server. Until then the game gives only a number, not a name;
+- when you tap a place on the map and choose **Show route**. This draws it in AstraGlass only; the game is not told.
+
+After you arrive, the last jump stays on the map until you aim somewhere else or move on. Where two places sit on top of each other, tap again to get the other one.
+
+### Read routes from the star map
+
+This is on from the start. You can switch it off under **Settings › Display**, on the PC that runs AstraGlass. When the game's log says you set a route, AstraGlass takes a picture of the game window, reads the destination and your position on your PC, and discards the picture. It reads with the text reader built into Windows first; when that misses the destination or your position, a second reader that comes with AstraGlass (PaddleOCR) goes over the same picture, which takes a second or two of processor time. It takes up to five tries over about fifteen seconds, only while the game is the window in front. Nothing is saved or sent, and nothing is put into the game.
+
+- Leave the star map open on the route for a few seconds after you set it.
+- It needs English game text. A destination the map does not have, such as a mining base, is named but not drawn.
+- It does not read a route you set before switching it on.
+- What each try found is written to `starmap.log` in `%APPDATA%\AstraGlass`, to see why a route did not show. If it finds nothing, try the game in borderless window mode.
+- The second reader needs Microsoft's Visual C++ Redistributable (x64), which most gaming PCs already have. If `starmap.log` says `second reader failed`, install it from Microsoft.
 
 ## Rock calculator
 
@@ -108,11 +137,12 @@ On **Ops › Mining › Rock calculator**, pick your mining head and enter the m
 - Windows 11, 64-bit, with the Microsoft Edge WebView2 Runtime (normally already installed).
 - A second screen with touch. The layout is designed for 1920 × 1080.
 - Optional: a joystick or gamepad, for the ship to follow your stick.
+- Microsoft's Visual C++ Redistributable (x64), for the second star map reader. Most gaming PCs already have it.
 - Star Citizen with **Game Telemetry** and **Game Telemetry Actions** switched on. The built-in schema is SDK `sc-5.0.4` (Alpha 5.0).
 
 ## Install
 
-1. Download `AstraGlass-1.1.1-win-x64.zip` from the official [Releases page](https://github.com/Skullsplitter-Dev/AstraGlass-Releases/releases/latest).
+1. Download `AstraGlass-1.3.1-win-x64.zip` from the official [Releases page](https://github.com/Skullsplitter-Dev/AstraGlass-Releases/releases/latest).
 2. Extract the entire archive into a new folder.
 3. Open `AstraGlass.exe`. No separate .NET SDK or runtime installation is needed; Microsoft Edge WebView2 Runtime must be installed.
 
@@ -135,7 +165,8 @@ Good to know:
 ## Privacy and data
 
 - AstraGlass talks to the game on your PC (`127.0.0.1:2942`) and serves its panel at `http://127.0.0.1:47830/`.
-- It reads `Game.log` for gear and air warnings, and your game profile for the telemetry passphrase and your flight bindings. It writes nothing to the game's files.
+- It reads `Game.log` for gear, air warnings, routes and where you are, and your game profile for the telemetry passphrase and your flight bindings. It writes nothing to the game's files.
+- With **Read routes from the star map** on, it takes a picture of the game window when you set a route, reads it on your PC and discards it. It is on from the start; switch it off under **Settings › Display**.
 - It reads your joystick or gamepad to tilt the ship. It sends nothing to it, and you can switch this off under **Settings › Display**.
 - When it starts, it asks GitHub once whether there is a newer version. Nothing about you or the game is sent, and nothing is downloaded or installed by itself. Switch it off under **Settings › Display**.
 - With the 3D hologram on, it downloads the ship list and each ship's model from [FleetYards.net](https://fleetyards.net) the first time you board that ship. Your telemetry is not sent. You can switch the hologram off under **Settings › Display**.
@@ -151,9 +182,10 @@ Turn on **Settings › Devices and recording › Allow tablets and phones**, res
 - The panel shows only what the game publishes, and the game decides which actions are available. An accepted command does not prove that the action happened; some door locks may not change.
 - Heading is shown only near a surface or in atmosphere. The game does not publish pitch or roll, so the hologram's tilt comes from your controls, or from turns and climbs.
 - The game sends speed without a direction. Space dust flows backwards when you fly backwards on a controller AstraGlass reads; with mouse and keyboard it always flows forwards. Strafes show what you push on your stick.
-- The map shows your last known location, not your exact position.
+- The map shows your last known location or an estimate, not your exact position. Names marked **Likely** can be wrong.
+- Reading the star map needs English game text.
 - Estimates, the rock calculator, landing thresholds and the High G level are first guesses.
-- Gear, helmet and out-of-air features read an undocumented log format, so a game patch can break them.
+- Gear, helmet, out-of-air and place features read an undocumented log format, so a game patch can break them.
 - Mining scan values come from a community list, not from the game.
 
 ## Support and feedback
@@ -170,6 +202,7 @@ See the [change log](CHANGELOG.md) for release history and [security policy](SEC
 - Scan signature table from [SC Signature](https://github.com/loggood22/sc-signature) (MIT)
 - Item names from [scunpacked-data](https://github.com/StarCitizenWiki/scunpacked-data). Place details are from Alpha 5.0.0 data: [sc-unpacked-data](https://github.com/Azharran/sc-unpacked-data), with places it lacks from [sc-gamedata-dumps](https://github.com/voidput/sc-gamedata-dumps), [UEX](https://uexcorp.space) and [StarMap](https://starmap.space). The names belong to Cloud Imperium Games. The one-line descriptions of stars, planets and moons are our own. Only the named settlements on Nyx I are listed; its other generated sites show no details
 - Community wire-format notes: Wild Knight Squadron sc-telemetry (MIT)
+- Second star map reader: [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) PP-OCRv6 models, as converted by [RapidOCR](https://github.com/RapidAI/RapidOCR) (Apache 2.0), run by [ONNX Runtime](https://github.com/microsoft/onnxruntime) (MIT)
 - Barlow, Inter and Saira Semi Condensed fonts (SIL Open Font License)
 - Ship models from [FleetYards.net](https://fleetyards.net)
 
