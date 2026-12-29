@@ -147,6 +147,11 @@ SOFTWARE.
 
 Its own third-party notices are in onnxruntime-ThirdPartyNotices.txt.
 
+Kokoro-82M text-to-speech model (used to record the spoken warnings) - Apache-2.0
+by hexgrad, https://huggingface.co/hexgrad/Kokoro-82M
+The recordings are included; the model is not. The licence text is below.
+
+
 PaddleOCR PP-OCRv6 small text detection and recognition models (second star map reader) - Apache-2.0
 Converted from official PaddleOCR models to ONNX and packaged for use with RapidOCR
 (https://github.com/RapidAI/RapidOCR, Copyright (c) 2021 RapidOCR Authors). The model

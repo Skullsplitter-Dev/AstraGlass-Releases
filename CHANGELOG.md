@@ -1,5 +1,32 @@
 # AstraGlass release history
 
+## 1.4.0
+
+- A new **Route** tab on Nav lists every jump of the route you set in the star map: those flown, the one under way with its own progress and time, and those to come, with distance and fuel.
+- The map draws the whole route instead of only the jump you are on, and says which one that is (Jump 2 of 3).
+- A stop with no name is called **Waypoint 1**, **Waypoint 2** and so on. When it lies on the straight line between two known places, it is marked on the map in yellow, as an estimate, and the next jump starts from it.
+- Names on the system map keep off the route's line where there is room.
+- Fixed: the short last hop of a route showed as complete from its start. Every jump now shows its own progress.
+- Fixed: the jump after an unnamed stop lost its start.
+- Fixed: any fuel figure on the star map could confirm a destination. Only the route's own fuel can now.
+- Fixed: with a pickup the map could not place, a contract could send you to the delivery first.
+- Fixed: the session totals left out quantum jumps. They now show their distance beside the number of jumps, and kilometres flown on their own.
+- Fixed: the same event could be counted twice in the session.
+- Fixed: a replay did not show the route and contract seen during the flight. New recordings keep them.
+
+## 1.3.3
+
+- The next stop of the contract you are tracking now shows on the Nav map and the **Destination** tab: first where to pick up, then, once the cargo is collected, where to deliver.
+- A jump you aim at the contract's marker, without the star map, is named when its length fits the way to that stop. It is marked **Likely**.
+- A route you set yourself, or a target the drive names, always comes first.
+- When a contract's place is not one the map knows, the Destination tab says **Contract destination not detected**.
+
+## 1.3.2
+
+- The spoken warnings have three natural voices: **Heart** (American), **Emma** (British) and **Fenrir** (American, male). They are recordings inside the app, so there is nothing to install and nothing extra to run during a flight.
+- Choose one under **Settings › Landing and sound › Voice**, and press **Test** to hear it. Heart is used until you choose. Your Windows voice is still in the list.
+- If a recording cannot be played, the Windows voice says the warning, and without one it beeps, as before.
+
 ## 1.3.1
 
 - **Read routes from the star map** is now on for a new install. If you already have AstraGlass, it stays as you have it. Switch it on or off under Settings › Display.
