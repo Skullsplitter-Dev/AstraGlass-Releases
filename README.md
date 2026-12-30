@@ -7,7 +7,7 @@
 
 AstraGlass turns a second touchscreen on your Windows PC into a ship and character panel for Star Citizen. It reads the game's own telemetry, shows what matters for what you are doing, and sends the actions you touch back to the game. It does not inject keys, run macros or modify the game.
 
-Version 1.4.0 · Developed by **Skullsplitter** · Free for non-commercial Star Citizen gameplay. An unofficial fan project, not affiliated with or endorsed by Cloud Imperium Games or Roberts Space Industries.
+Version 1.4.1 · Developed by **Skullsplitter** · Free for non-commercial Star Citizen gameplay. An unofficial fan project, not affiliated with or endorsed by Cloud Imperium Games or Roberts Space Industries.
 
 ## Download
 
@@ -37,19 +37,19 @@ Free to use. No account or payment required to download from the public release 
 ## Demonstration
 
 <p align="center">
-  <img src="docs/AstraGlass-demo.webp" alt="A flight on the AstraGlass panel: sitting down, take-off, quantum jump, combat page, landing and on foot" width="960">
+  <img src="docs/AstraGlass-demo.webp" alt="The AstraGlass panel in use: sitting down, take-off, a contract, a route of two jumps, combat page, landing and on foot" width="960">
 </p>
 
-A flight in a Drake Corsair, in eight steps: sitting down, take-off, quantum jump, combat page, landing, a descent warning, touchdown and on foot. [Watch it as an MP4](docs/AstraGlass-demo.mp4).
+Two flights, in eleven steps. In a Drake Corsair: sitting down, take-off, combat page, landing, a descent warning, touchdown and on foot. In an Argo RAFT, in Pyro: where a contract picks up and delivers, and a route of two jumps, the long one sped up. [Watch it as an MP4](docs/AstraGlass-demo.mp4).
 
-> The video and screenshots show the app's real interface replaying a recording of a real flight. The list of game actions is an example, as a recording does not include it.
+> The video and screenshots show the app's real interface replaying recordings of real flights. The aUEC balance and the list of game actions are examples.
 
 ## Highlights
 
 - **Follows what you are doing.** Sit in the pilot seat and it opens Flight; stand up and it opens On foot; turret, mining, salvage and quantum travel have their own views. You can also fix it to one page.
 - **One-touch controls.** Buttons use the actions the game publishes. Switches show the current state and what a touch will do, and risky ones must be held.
 - **Warnings you can hear.** Missile, shield face down, hull, fuel, low health and oxygen, out of air, helmet off and more, each with its own setting. Spoken in one of three natural voices, or as beeps if you prefer.
-- **A map of where you are.** Stars, planets, moons, stations and gateways, with your quantum route when you travel.
+- **A map of where you are.** Stars, planets, moons, stations and gateways, with your whole quantum route and where your contract sends you.
 - **Help with landing.** Height, descent rate, time to ground and gear state come up as you approach, with a reminder if the gear is left down after take-off.
 - **Your ship in 3D.** A hologram with the four shield faces, turned to your heading and tilting with your flying.
 - **Your character.** A body figure coloured by health, a heartbeat, vitals, and the gear you are wearing.
@@ -60,10 +60,14 @@ A flight in a Drake Corsair, in eight steps: sitting down, take-off, quantum jum
 | Flight | Combat |
 |:---:|:---:|
 | [![Flight page](docs/screens/flight.webp)](docs/screens/flight.webp) | [![Combat page](docs/screens/combat.webp)](docs/screens/combat.webp) |
-| **Navigation: the system** | **Systems** |
+| **Navigation: your route, jump by jump** | **Systems** |
 | [![Navigation page](docs/screens/nav.webp)](docs/screens/nav.webp) | [![Systems page](docs/screens/systems.webp)](docs/screens/systems.webp) |
+| **Navigation: where a contract delivers** | **Three natural voices for the warnings** |
+| [![Navigation page with a contract's destination](docs/screens/contract.webp)](docs/screens/contract.webp) | [![Landing and sound settings with the voice choice](docs/screens/voice.webp)](docs/screens/voice.webp) |
 | **Landing** | **On foot** |
 | [![Flight page with the landing panel](docs/screens/landing.webp)](docs/screens/landing.webp) | [![On foot page](docs/screens/onfoot.webp)](docs/screens/onfoot.webp) |
+| **A warning while landing** | **On foot: the gear you wear** |
+| [![Flight page warning of a fast descent](docs/screens/warning.webp)](docs/screens/warning.webp) | [![On foot page listing worn gear](docs/screens/gear.webp)](docs/screens/gear.webp) |
 | **Cockpit** | **Operations: rock calculator** |
 | [![Cockpit page](docs/screens/cockpit.webp)](docs/screens/cockpit.webp) | [![Operations page with the rock calculator](docs/screens/ops.webp)](docs/screens/ops.webp) |
 | **Social** | **All actions** |
@@ -146,7 +150,7 @@ On **Ops › Mining › Rock calculator**, pick your mining head and enter the m
 
 ## Install
 
-1. Download `AstraGlass-1.4.0-win-x64.zip` from the official [Releases page](https://github.com/Skullsplitter-Dev/AstraGlass-Releases/releases/latest).
+1. Download `AstraGlass-1.4.1-win-x64.zip` from the official [Releases page](https://github.com/Skullsplitter-Dev/AstraGlass-Releases/releases/latest).
 2. Extract the entire archive into a new folder.
 3. Open `AstraGlass.exe`. No separate .NET SDK or runtime installation is needed; Microsoft Edge WebView2 Runtime must be installed.
 

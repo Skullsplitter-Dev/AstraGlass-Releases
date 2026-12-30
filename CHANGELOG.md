@@ -1,5 +1,19 @@
 # AstraGlass release history
 
+## 1.4.1
+
+- The AstraGlass logo is in the status line of every page. With several warnings showing, only its symbol stays.
+- Fixed: a contract's pickup at a jump gateway was not detected. Two gateways in Pyro are built alike, so there the gateway is named once you have been seen at it.
+- Fixed: the Pyro system was turned about 85 degrees from the game's own star map, so a position read from the star map was drawn in the wrong place.
+- Pyro and Stanton asteroid bases, such as RMB-GRAY, are placed on the map when they are part of your route.
+- Fixed: at a gateway, your known location could be replaced by "Your position".
+- Fixed: the last row of a route could stay unfinished after you arrived, and an old route could stay on the map after you went through a jump point.
+- Fixed: with the map closed in on a route, the star could shine through the figures below it.
+- Fixed: jump points were missing from the map, and a destination could be listed twice.
+- Fixed: the list of jumps could be lost when the game logged the number of jumps a moment late.
+- Fixed: Emma added a sound to the end of "Out of quantum".
+- New pictures and a new demonstration video in the README and the User Guide.
+
 ## 1.4.0
 
 - A new **Route** tab on Nav lists every jump of the route you set in the star map: those flown, the one under way with its own progress and time, and those to come, with distance and fuel.
