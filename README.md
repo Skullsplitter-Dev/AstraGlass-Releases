@@ -7,7 +7,7 @@
 
 AstraGlass turns a second touchscreen on your Windows PC into a ship and character panel for Star Citizen. It reads the game's own telemetry, shows what matters for what you are doing, and sends the actions you touch back to the game. It does not inject keys, run macros or modify the game.
 
-Version 1.4.1 · Developed by **Skullsplitter** · Free for non-commercial Star Citizen gameplay. An unofficial fan project, not affiliated with or endorsed by Cloud Imperium Games or Roberts Space Industries.
+Version 1.5.0 · Developed by **Skullsplitter** · Free for non-commercial Star Citizen gameplay. An unofficial fan project, not affiliated with or endorsed by Cloud Imperium Games or Roberts Space Industries.
 
 ## Download
 
@@ -19,7 +19,8 @@ Free to use. No account or payment required to download from the public release 
 
 - **The whole route, jump by jump.** A new **Route** tab on Nav lists every jump of the route you set, with its distance and fuel, and the map draws them all.
 - **Contracts know where to go.** Track a contract and its next stop shows on the Nav map and the Destination tab: where to pick up, then where to deliver.
-- **Natural voices for the warnings.** Heart, Emma or Fenrir now say them, chosen under Settings › Landing and sound. Nothing to install.
+- **Natural voices for the warnings.** Heart, Emma, Fenrir or Eric now say them, chosen under Settings › Landing and sound. Nothing to install.
+- **A welcome as it opens.** The glass lights up and rings, greets you in the voice you chose and clears to the page. You can switch it off.
 - **Routes straight from the star map.** Set a route and it shows on the Nav map, without having flown there first. AstraGlass reads a picture of the game window for this. It is on from the start, and you can switch it off.
 - **Every jump shows its progress,** including jumps you aim without the star map, which are named when AstraGlass can work out where they lead.
 - **Break a jump off** and the map marks an estimated position, where the next one starts.
@@ -48,7 +49,7 @@ Two flights, in eleven steps. In a Drake Corsair: sitting down, take-off, combat
 
 - **Follows what you are doing.** Sit in the pilot seat and it opens Flight; stand up and it opens On foot; turret, mining, salvage and quantum travel have their own views. You can also fix it to one page.
 - **One-touch controls.** Buttons use the actions the game publishes. Switches show the current state and what a touch will do, and risky ones must be held.
-- **Warnings you can hear.** Missile, shield face down, hull, fuel, low health and oxygen, out of air, helmet off and more, each with its own setting. Spoken in one of three natural voices, or as beeps if you prefer.
+- **Warnings you can hear.** Missile, shield face down, hull, fuel, low health and oxygen, out of air, helmet off and more, each with its own setting. Spoken in one of four natural voices, or as beeps if you prefer.
 - **A map of where you are.** Stars, planets, moons, stations and gateways, with your whole quantum route and where your contract sends you.
 - **Help with landing.** Height, descent rate, time to ground and gear state come up as you approach, with a reminder if the gear is left down after take-off.
 - **Your ship in 3D.** A hologram with the four shield faces, turned to your heading and tilting with your flying.
@@ -62,7 +63,7 @@ Two flights, in eleven steps. In a Drake Corsair: sitting down, take-off, combat
 | [![Flight page](docs/screens/flight.webp)](docs/screens/flight.webp) | [![Combat page](docs/screens/combat.webp)](docs/screens/combat.webp) |
 | **Navigation: your route, jump by jump** | **Systems** |
 | [![Navigation page](docs/screens/nav.webp)](docs/screens/nav.webp) | [![Systems page](docs/screens/systems.webp)](docs/screens/systems.webp) |
-| **Navigation: where a contract delivers** | **Three natural voices for the warnings** |
+| **Navigation: where a contract delivers** | **Four natural voices for the warnings** |
 | [![Navigation page with a contract's destination](docs/screens/contract.webp)](docs/screens/contract.webp) | [![Landing and sound settings with the voice choice](docs/screens/voice.webp)](docs/screens/voice.webp) |
 | **Landing** | **On foot** |
 | [![Flight page with the landing panel](docs/screens/landing.webp)](docs/screens/landing.webp) | [![On foot page](docs/screens/onfoot.webp)](docs/screens/onfoot.webp) |
@@ -150,7 +151,7 @@ On **Ops › Mining › Rock calculator**, pick your mining head and enter the m
 
 ## Install
 
-1. Download `AstraGlass-1.4.1-win-x64.zip` from the official [Releases page](https://github.com/Skullsplitter-Dev/AstraGlass-Releases/releases/latest).
+1. Download `AstraGlass-1.5.0-win-x64.zip` from the official [Releases page](https://github.com/Skullsplitter-Dev/AstraGlass-Releases/releases/latest).
 2. Extract the entire archive into a new folder.
 3. Open `AstraGlass.exe`. No separate .NET SDK or runtime installation is needed; Microsoft Edge WebView2 Runtime must be installed.
 
@@ -176,7 +177,7 @@ Good to know:
 - It reads `Game.log` for gear, air warnings, routes, contract stops and where you are, and your game profile for the telemetry passphrase and your flight bindings. It writes nothing to the game's files.
 - With **Read routes from the star map** on, it takes a picture of the game window when you set a route, reads it on your PC and discards it. It is on from the start; switch it off under **Settings › Display**.
 - It reads your joystick or gamepad to tilt the ship. It sends nothing to it, and you can switch this off under **Settings › Display**.
-- When it starts, it asks GitHub once whether there is a newer version. Nothing about you or the game is sent, and nothing is downloaded or installed by itself. Switch it off under **Settings › Display**.
+- When it starts, it asks GitHub once whether there is a newer version. Nothing about you or the game is sent, and nothing is downloaded or installed by itself. Switch it off under **Settings › About**.
 - With the 3D hologram on, it downloads the ship list and each ship's model from [FleetYards.net](https://fleetyards.net) the first time you board that ship. Your telemetry is not sent. You can switch the hologram off under **Settings › Display**.
 - Settings, models and recordings stay in `%APPDATA%\AstraGlass`; page layouts in `%LOCALAPPDATA%\AstraGlass`. The passphrase is encrypted for your Windows account.
 - Recording is off unless you turn it on. Recordings hold raw telemetry, including information about your character, and the routes and contract stops AstraGlass found, so look before you share one.

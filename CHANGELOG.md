@@ -1,5 +1,58 @@
 # AstraGlass release history
 
+## 1.5.0
+
+- New: a greeting as AstraGlass opens. The glass lights up and rings, says "Welcome, pilot. Glass is live." in the voice you chose, and clears to the page. Before the game is running it says "The verse is waiting." instead, and during a jump nothing. A tap or a warning clears it at once. It can be switched off under Settings › Landing and sound.
+- New: a fourth voice, **Eric** (American, male), chosen in the same place.
+- Fixed: a route cancelled just before its end was listed as flown. The game's log says which it was, and AstraGlass now goes by that.
+- Fixed: two targets with one name were taken for the same jump.
+- Fixed: changing to another player counted the difference between their balances as earnings.
+
+## 1.4.5
+
+- Fixed: a jump broken off, or a route cancelled, seconds before its end was listed as flown.
+- Fixed: a jump whose remaining time went back up while its distance was missing could be shown as arrived.
+- Fixed: a new target could take over the progress of the one before if its distance was missing.
+- Fixed: a target whose name was corrected during a jump lost its progress.
+- Fixed: a jump that never gave a remaining time could stay on the map as flying after you left your seat.
+- Fixed: the start and fuel of a route were lost if the game's log gave them just before the pick, and those of an earlier pick of the same place could be shown.
+- Fixed: a place's name could overrule the game's own record of which place it is.
+- Fixed: a remaining distance that went up and down again was counted twice in the session's quantum distance.
+- Fixed: contract details could be kept after changing to another player.
+
+## 1.4.4
+
+- Dates, times and numbers are written in English everywhere, whatever language Windows is set to: for example Dec 30, 2026, 19:46 and 12,346 km. Names of recordings no longer depend on the calendar Windows uses.
+
+## 1.4.3
+
+- Fixed: when the star map gave the destination but not its list of jumps, AstraGlass stopped looking. It now looks again, and asks its second reader for the list.
+- Fixed: a route cancelled during a jump stayed on the Route tab.
+- Fixed: a jump already under way when AstraGlass was opened could stay on the map as flying after you left your seat.
+- Fixed: a jump's progress went back to nothing if the game left out the distance for a few seconds.
+- Fixed: names on a route's list that were read late were lost when AstraGlass was reopened.
+- Fixed: a very short hop could be taken for the way to a distant moon.
+- Fixed: a jump that ended somewhere other than the route's list said was listed under the planned name.
+- Fixed: picking the same destination twice in a row could keep the start and fuel of the first pick.
+- Fixed: the session counted distance while telemetry stood still, and could join two ships' jumps into one.
+- Fixed: a screen that connected at the moment a setting changed could keep the old one.
+- Fixed: a recording could begin on a data source that was just being left.
+
+## 1.4.2
+
+- Settings has an **About** tab, with the version, the check for new versions and the developer. The ship hologram has a panel of its own under Display, so every tab fits the panel without scrolling.
+- Numbers are written the same way on every page, whatever language Windows is set to.
+- AstraGlass keeps much less memory in use.
+- Fixed: starting or stopping a recording at the moment the game link or the route changed could, rarely, freeze AstraGlass.
+- Fixed: the kilometres flown in the session log counted quantum jumps at the speed from before the jump, so the total was too high.
+- Fixed: one page that could not be drawn could stop the whole panel until it was reloaded.
+- Fixed: Systems could show an arrival time of "1 min 60 s", and Flight a heading of 360° where the other pages show 000°.
+- Fixed: the session log showed old totals for up to five seconds after it was opened.
+- Fixed: a setting that could not be saved stayed on show as if it had been.
+- Fixed: Settings went on showing the last state of the game link while the panel was cut off from AstraGlass.
+- Fixed: the keyboard button on Actions could still say "Return to game" after the keyboard had been given back.
+- Fixed: reloading the panel during a ship model's first download left the hologram without it for a minute.
+
 ## 1.4.1
 
 - The AstraGlass logo is in the status line of every page. With several warnings showing, only its symbol stays.
