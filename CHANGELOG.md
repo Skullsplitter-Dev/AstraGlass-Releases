@@ -1,5 +1,9 @@
 # AstraGlass release history
 
+## 1.5.1
+
+- The About page fills the whole panel, with a larger logo and larger text.
+
 ## 1.5.0
 
 - New: a greeting as AstraGlass opens. The glass lights up and rings, says "Welcome, pilot. Glass is live." in the voice you chose, and clears to the page. Before the game is running it says "The verse is waiting." instead, and during a jump nothing. A tap or a warning clears it at once. It can be switched off under Settings › Landing and sound.
