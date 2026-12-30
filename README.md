@@ -58,8 +58,10 @@ Two flights, in eleven steps. In a Drake Corsair: sitting down, take-off, combat
 
 ## Screenshots
 
-| Flight | Combat |
+| The opening | About |
 |:---:|:---:|
+| [![The opening: light crosses the glass, a welcome appears, and it clears to the Flight page](docs/screens/opening.webp)](docs/screens/opening.webp) | [![About page with the version and the developer](docs/screens/about.webp)](docs/screens/about.webp) |
+| **Flight** | **Combat** |
 | [![Flight page](docs/screens/flight.webp)](docs/screens/flight.webp) | [![Combat page](docs/screens/combat.webp)](docs/screens/combat.webp) |
 | **Navigation: your route, jump by jump** | **Systems** |
 | [![Navigation page](docs/screens/nav.webp)](docs/screens/nav.webp) | [![Systems page](docs/screens/systems.webp)](docs/screens/systems.webp) |
