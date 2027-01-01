@@ -7,7 +7,7 @@
 
 AstraGlass turns a second touchscreen on your Windows PC into a ship and character panel for Star Citizen. It reads the game's own telemetry, shows what matters for what you are doing, and sends the actions you touch back to the game. It does not modify the game. It presses keys in the game for one thing only: to get [your exact position](#your-exact-position), which you can switch off.
 
-Version 1.6.0 · Developed by **Skullsplitter** · Free for non-commercial Star Citizen gameplay. An unofficial fan project, not affiliated with or endorsed by Cloud Imperium Games or Roberts Space Industries.
+Version 1.6.1 · Developed by **Skullsplitter** · Free for non-commercial Star Citizen gameplay. An unofficial fan project, not affiliated with or endorsed by Cloud Imperium Games or Roberts Space Industries.
 
 ## Download
 
@@ -17,7 +17,7 @@ Free to use. No account or payment required to download from the public release 
 
 ## New since 1.1
 
-- **Your exact position.** Stop anywhere in open space and the map shows exactly where you are. AstraGlass asks the game by itself, or when you press **Get position**.
+- **Your exact position.** The map can show exactly where you are, anywhere in open space. Press **Get position** and AstraGlass asks the game, or let it ask by itself each time you stop.
 - **The whole route, jump by jump.** A new **Route** tab on Nav lists every jump of the route you set, with its distance and fuel, and the map draws them all.
 - **Contracts know where to go.** Track a contract and its next stop shows on the Nav map and the Destination tab: where to pick up, then where to deliver.
 - **Natural voices for the warnings.** Heart, Emma, Fenrir or Eric now say them, chosen under Settings › Landing and sound. Nothing to install.
@@ -146,8 +146,8 @@ The button at the top of the map, beside **System**, gets your exact position fr
 
 The game gives your position only through a command in its chat, `/showlocation`. AstraGlass enters it for you: it presses **F12** if the chat is hidden, then **Enter**, **Left Ctrl+V** and **Enter**, and puts the chat and your clipboard back as they were. It usually takes one to five seconds. Choose what it does under **Settings › Display › When my position is unknown**:
 
-- **Fix automatically** (from the start): it asks by itself once each time you stop in open space, about seven seconds after you stop, and when you press the button. It holds back near planets and moons, on foot, for a minute after you are hit, while you type, and while you use the star map.
-- **Ask me**: only when you press the button.
+- **Ask me** (from the start): only when you press the button.
+- **Fix automatically**: when you press the button, and by itself once each time you stop in open space, about seven seconds after you stop. It holds back near planets and moons, on foot, for a minute after you are hit, while you type, and while you use the star map.
 - **Do nothing**: the button is hidden, and no keys are pressed.
 
 Good to know:
@@ -181,7 +181,7 @@ On **Ops › Mining › Rock calculator**, pick your mining head and enter the m
 
 ## Install
 
-1. Download `AstraGlass-1.6.0-win-x64.zip` from the official [Releases page](https://github.com/Skullsplitter-Dev/AstraGlass-Releases/releases/latest).
+1. Download `AstraGlass-1.6.1-win-x64.zip` from the official [Releases page](https://github.com/Skullsplitter-Dev/AstraGlass-Releases/releases/latest).
 2. Extract the entire archive into a new folder.
 3. Open `AstraGlass.exe`. No separate .NET SDK or runtime installation is needed; Microsoft Edge WebView2 Runtime must be installed.
 
@@ -206,7 +206,7 @@ Good to know:
 - AstraGlass talks to the game on your PC (`127.0.0.1:2942`) and serves its panel at `http://127.0.0.1:47830/`.
 - It reads `Game.log` for gear, air warnings, routes, contract stops and where you are, and your game profile for the telemetry passphrase and your flight bindings. It writes nothing to the game's files.
 - With **Read routes from the star map** on, it takes a picture of the game window when you set a route, reads it on your PC and discards it. It is on from the start; switch it off under **Settings › Display**.
-- To get your exact position, it presses a few keys in the game to enter `/showlocation` in the chat, and uses the clipboard for a moment. It does so by itself from the start; choose **Ask me** or **Do nothing** under **Settings › Display**. While this is on, it looks at text copied to the clipboard only to see whether it is such a position. Positions stay on your PC.
+- To get your exact position, it presses a few keys in the game to enter `/showlocation` in the chat, and uses the clipboard for a moment. It does so only when you press the button, unless you choose **Fix automatically** under **Settings › Display**. **Do nothing** switches it off. While this is on, it looks at text copied to the clipboard only to see whether it is such a position. Positions stay on your PC.
 - It reads your joystick or gamepad to tilt the ship. It sends nothing to it, and you can switch this off under **Settings › Display**.
 - When it starts, it asks GitHub once whether there is a newer version. Nothing about you or the game is sent, and nothing is downloaded or installed by itself. Switch it off under **Settings › About**.
 - With the 3D hologram on, it downloads the ship list and each ship's model from [FleetYards.net](https://fleetyards.net) the first time you board that ship. Your telemetry is not sent. You can switch the hologram off under **Settings › Display**.

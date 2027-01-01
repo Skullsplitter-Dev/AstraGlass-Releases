@@ -1,5 +1,10 @@
 # AstraGlass release history
 
+## 1.6.1
+
+- Changed: AstraGlass now gets your exact position only when you press **Get position**. To have it done by itself each time you stop in open space, choose **Fix automatically** under Settings › Display › When my position is unknown.
+- Changed: 1.6.0 did this by itself from the start, so after the update it is set to **Ask me** once. Choose **Fix automatically** again if you want it; AstraGlass then keeps your choice.
+
 ## 1.6.0
 
 - New: your exact position in open space. AstraGlass asks the game by itself each time you stop, or when you press **Get position** at the top of the Nav map. It enters one command, `/showlocation`, in the game's chat, and puts the chat and your clipboard back as they were. Choose **Fix automatically**, **Ask me** or **Do nothing** under Settings › Display.
