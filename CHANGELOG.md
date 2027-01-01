@@ -1,5 +1,12 @@
 # AstraGlass release history
 
+## 1.6.0
+
+- New: your exact position in open space. AstraGlass asks the game by itself each time you stop, or when you press **Get position** at the top of the Nav map. It enters one command, `/showlocation`, in the game's chat, and puts the chat and your clipboard back as they were. Choose **Fix automatically**, **Ask me** or **Do nothing** under Settings › Display.
+- New: **Update position** asks again where the position is already known, also while you fly, for example when mining.
+- New: a position that is out of date is yellow on the map, with its age. Near a planet or moon the map names it and says that the exact spot is not known.
+- Fixed: the last short hop of a route to a Lagrange point could lose the known position.
+
 ## 1.5.1
 
 - The About page fills the whole panel, with a larger logo and larger text.

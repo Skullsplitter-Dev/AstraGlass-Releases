@@ -5,9 +5,9 @@
   </picture>
 </p>
 
-AstraGlass turns a second touchscreen on your Windows PC into a ship and character panel for Star Citizen. It reads the game's own telemetry, shows what matters for what you are doing, and sends the actions you touch back to the game. It does not inject keys, run macros or modify the game.
+AstraGlass turns a second touchscreen on your Windows PC into a ship and character panel for Star Citizen. It reads the game's own telemetry, shows what matters for what you are doing, and sends the actions you touch back to the game. It does not modify the game. It presses keys in the game for one thing only: to get [your exact position](#your-exact-position), which you can switch off.
 
-Version 1.5.1 · Developed by **Skullsplitter** · Free for non-commercial Star Citizen gameplay. An unofficial fan project, not affiliated with or endorsed by Cloud Imperium Games or Roberts Space Industries.
+Version 1.6.0 · Developed by **Skullsplitter** · Free for non-commercial Star Citizen gameplay. An unofficial fan project, not affiliated with or endorsed by Cloud Imperium Games or Roberts Space Industries.
 
 ## Download
 
@@ -17,6 +17,7 @@ Free to use. No account or payment required to download from the public release 
 
 ## New since 1.1
 
+- **Your exact position.** Stop anywhere in open space and the map shows exactly where you are. AstraGlass asks the game by itself, or when you press **Get position**.
 - **The whole route, jump by jump.** A new **Route** tab on Nav lists every jump of the route you set, with its distance and fuel, and the map draws them all.
 - **Contracts know where to go.** Track a contract and its next stop shows on the Nav map and the Destination tab: where to pick up, then where to deliver.
 - **Natural voices for the warnings.** Heart, Emma, Fenrir or Eric now say them, chosen under Settings › Landing and sound. Nothing to install.
@@ -50,7 +51,7 @@ Two flights, in eleven steps. In a Drake Corsair: sitting down, take-off, combat
 - **Follows what you are doing.** Sit in the pilot seat and it opens Flight; stand up and it opens On foot; turret, mining, salvage and quantum travel have their own views. You can also fix it to one page.
 - **One-touch controls.** Buttons use the actions the game publishes. Switches show the current state and what a touch will do, and risky ones must be held.
 - **Warnings you can hear.** Missile, shield face down, hull, fuel, low health and oxygen, out of air, helmet off and more, each with its own setting. Spoken in one of four natural voices, or as beeps if you prefer.
-- **A map of where you are.** Stars, planets, moons, stations and gateways, with your whole quantum route and where your contract sends you.
+- **A map of where you are.** Stars, planets, moons, stations and gateways, with your exact position in open space, your whole quantum route and where your contract sends you.
 - **Help with landing.** Height, descent rate, time to ground and gear state come up as you approach, with a reminder if the gear is left down after take-off.
 - **Your ship in 3D.** A hologram with the four shield faces, turned to your heading and tilting with your flying.
 - **Your character.** A body figure coloured by health, a heartbeat, vitals, and the gear you are wearing.
@@ -75,6 +76,8 @@ Two flights, in eleven steps. In a Drake Corsair: sitting down, take-off, combat
 | [![Cockpit page](docs/screens/cockpit.webp)](docs/screens/cockpit.webp) | [![Operations page with the rock calculator](docs/screens/ops.webp)](docs/screens/ops.webp) |
 | **Social** | **All actions** |
 | [![Social page](docs/screens/social.webp)](docs/screens/social.webp) | [![Actions page](docs/screens/actions.webp)](docs/screens/actions.webp) |
+| **Navigation: an estimated position** | **Navigation: your exact position** |
+| [![Navigation page with an estimated position in yellow](docs/screens/position-before.webp)](docs/screens/position-before.webp) | [![Navigation page with the exact position](docs/screens/position.webp)](docs/screens/position.webp) |
 | **Navigation: around a planet** | **Display settings** |
 | [![Navigation page showing microTech](docs/screens/nav-planet.webp)](docs/screens/nav-planet.webp) | [![Display settings](docs/screens/settings.webp)](docs/screens/settings.webp) |
 
@@ -114,7 +117,7 @@ You need to set it up by hand if a turn is missing: bindings you never changed i
 
 ## Navigation map
 
-**System** shows the whole star system; the second button shows the planet you are at. The map stays on System until you tap that button. The game's telemetry does not send your position, so the map marks your last known location, or your position as the star map showed it when you set a route. The route and progress during a quantum jump are an illustration: the line fills as the game's estimated time for the jump runs out. Every jump shows its progress. The line is cyan where AstraGlass can confirm it and yellow where it is approximate: a leg on the way (filled only as far as its length reaches), or a jump first seen part of the way through. When a jump's start or destination is not on the map or was not detected, a bar under the map shows the progress instead. AstraGlass itself follows the trip, so every screen shows the same, and a jump is taken up again after a page is reloaded, the connection drops or AstraGlass is reopened, as long as the drive's arrival time shows that it is the same jump. After a jump you break off, the map marks an **Estimated position**, worked out from the distance that was left, and the next jump starts from it in yellow. This needs both ends of the broken-off jump to be known. When the two ends of a jump are close together, the map zooms in so you can see it.
+**System** shows the whole star system; the second button shows the planet you are at. The map stays on System until you tap that button. The game's telemetry does not send your position, so the map marks your last known location, your position as the star map showed it when you set a route, or your exact position when AstraGlass has asked the game for it (see [below](#your-exact-position)). A position that is out of date is yellow, with its age. The route and progress during a quantum jump are an illustration: the line fills as the game's estimated time for the jump runs out. Every jump shows its progress. The line is cyan where AstraGlass can confirm it and yellow where it is approximate: a leg on the way (filled only as far as its length reaches), or a jump first seen part of the way through. When a jump's start or destination is not on the map or was not detected, a bar under the map shows the progress instead. AstraGlass itself follows the trip, so every screen shows the same, and a jump is taken up again after a page is reloaded, the connection drops or AstraGlass is reopened, as long as the drive's arrival time shows that it is the same jump. After a jump you break off, the map marks an **Estimated position**, worked out from the distance that was left, and the next jump starts from it in yellow. This needs both ends of the broken-off jump to be known. When the two ends of a jump are close together, the map zooms in so you can see it.
 
 The **Route** tab lists the jumps of the route you set: those flown, the one under way with its progress and time, and those to come, with the distance and fuel of each. The map draws the jumps flown, the one under way and those to come. A stop the star map gives no name is called **Waypoint 1**, **Waypoint 2** and so on. When it lies on the straight line between two places AstraGlass knows, it is marked on the map in yellow, as an estimate. The jumps are read from the star map with your route, and followed in order with the count the game writes in `Game.log`. If a figure cannot be read, it is left out.
 
@@ -128,6 +131,31 @@ A route stays until you arrive, cancel it or change server; one the game says no
 - when you tap a place on the map and choose **Show route**. This draws it in AstraGlass only; the game is not told.
 
 After you arrive, the last jump stays on the map until you aim somewhere else or move on. Where two places sit on top of each other, tap again to get the other one.
+
+### Your exact position
+
+The button at the top of the map, beside **System**, gets your exact position from the game. It works while you are stopped or flying, and is hidden during a jump.
+
+| It says | Meaning |
+|---|---|
+| **Get position** | The map has only an old or rough position, or none. Press to get it |
+| **Getting position** | The game is being asked |
+| **Position updated** | It worked |
+| **Update position** | Your position is known. Press again if you have moved, for example while mining |
+| **No answer, Try again** | The game did not answer |
+
+The game gives your position only through a command in its chat, `/showlocation`. AstraGlass enters it for you: it presses **F12** if the chat is hidden, then **Enter**, **Left Ctrl+V** and **Enter**, and puts the chat and your clipboard back as they were. It usually takes one to five seconds. Choose what it does under **Settings › Display › When my position is unknown**:
+
+- **Fix automatically** (from the start): it asks by itself once each time you stop in open space, about seven seconds after you stop, and when you press the button. It holds back near planets and moons, on foot, for a minute after you are hit, while you type, and while you use the star map.
+- **Ask me**: only when you press the button.
+- **Do nothing**: the button is hidden, and no keys are pressed.
+
+Good to know:
+
+- Near a planet or moon the map names it and says **Exact spot not known**, because planets turn and AstraGlass does not yet know how far.
+- It needs the game's own chat keys (F12, Enter and Left Ctrl+V), and the game must be the window in front. If the chat is not where AstraGlass expects it, the ship can be nudged for a moment.
+- Typing `/showlocation` yourself works too: AstraGlass sees the position the game copies.
+- What each try found is written to `position.log` in `%APPDATA%\AstraGlass`.
 
 ### Read routes from the star map
 
@@ -153,7 +181,7 @@ On **Ops › Mining › Rock calculator**, pick your mining head and enter the m
 
 ## Install
 
-1. Download `AstraGlass-1.5.1-win-x64.zip` from the official [Releases page](https://github.com/Skullsplitter-Dev/AstraGlass-Releases/releases/latest).
+1. Download `AstraGlass-1.6.0-win-x64.zip` from the official [Releases page](https://github.com/Skullsplitter-Dev/AstraGlass-Releases/releases/latest).
 2. Extract the entire archive into a new folder.
 3. Open `AstraGlass.exe`. No separate .NET SDK or runtime installation is needed; Microsoft Edge WebView2 Runtime must be installed.
 
@@ -178,6 +206,7 @@ Good to know:
 - AstraGlass talks to the game on your PC (`127.0.0.1:2942`) and serves its panel at `http://127.0.0.1:47830/`.
 - It reads `Game.log` for gear, air warnings, routes, contract stops and where you are, and your game profile for the telemetry passphrase and your flight bindings. It writes nothing to the game's files.
 - With **Read routes from the star map** on, it takes a picture of the game window when you set a route, reads it on your PC and discards it. It is on from the start; switch it off under **Settings › Display**.
+- To get your exact position, it presses a few keys in the game to enter `/showlocation` in the chat, and uses the clipboard for a moment. It does so by itself from the start; choose **Ask me** or **Do nothing** under **Settings › Display**. While this is on, it looks at text copied to the clipboard only to see whether it is such a position. Positions stay on your PC.
 - It reads your joystick or gamepad to tilt the ship. It sends nothing to it, and you can switch this off under **Settings › Display**.
 - When it starts, it asks GitHub once whether there is a newer version. Nothing about you or the game is sent, and nothing is downloaded or installed by itself. Switch it off under **Settings › About**.
 - With the 3D hologram on, it downloads the ship list and each ship's model from [FleetYards.net](https://fleetyards.net) the first time you board that ship. Your telemetry is not sent. You can switch the hologram off under **Settings › Display**.
@@ -193,7 +222,7 @@ Turn on **Settings › Devices and recording › Allow tablets and phones**, res
 - The panel shows only what the game publishes, and the game decides which actions are available. An accepted command does not prove that the action happened; some door locks may not change.
 - Heading is shown only near a surface or in atmosphere. The game does not publish pitch or roll, so the hologram's tilt comes from your controls, or from turns and climbs.
 - The game sends speed without a direction. Space dust flows backwards when you fly backwards on a controller AstraGlass reads; with mouse and keyboard it always flows forwards. Strafes show what you push on your stick.
-- The map shows your last known location or an estimate, not your exact position. Names marked **Likely** can be wrong.
+- The map can show your exact position only in open space. Near a planet or moon, and until the game is asked, it shows your last known location or an estimate. Names marked **Likely** can be wrong.
 - Reading the star map needs English game text.
 - Estimates, the rock calculator, landing thresholds and the High G level are first guesses.
 - Gear, helmet, out-of-air and place features read an undocumented log format, so a game patch can break them.
